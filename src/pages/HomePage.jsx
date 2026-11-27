@@ -208,7 +208,7 @@ export default function HomePage() {
                       Courses
                     </h3>
                     <p className="mt-2 text-xs sm:text-sm text-slate-200 leading-relaxed">
-                      Offering B.Sc. Nursing, GNM, and Paramedical Diploma programs with structured clinical exposure.
+                      Offering GNM and Paramedical Diploma programs with structured clinical exposure.
                     </p>
                     <Link
                       to="/courses"

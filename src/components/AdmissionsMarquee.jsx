@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 
 const MARQUEE_ITEMS = [
-  'Admissions Open for 2026–27 — B.Sc. Nursing, GNM & Paramedical Diplomas',
+  'Admissions Open for 2026–27 — GNM & Paramedical Diplomas',
   'Siddhartha Paramedical Colleges & Vennela School of Nursing — Nalgonda, Telangana',
   '100% Clinical Hospital Rotations & Hands-on Simulation Labs',
   'Admissions Helpline: +91 93464 10606 (Mon–Sat, 8:30 AM – 6:00 PM)',

@@ -14,22 +14,6 @@ const COURSE_CATEGORIES = ['All Programs', 'Nursing Programs', 'Paramedical Dipl
 
 const COURSES_LIST = [
   {
-    id: 'bsc-nursing',
-    category: 'Nursing Programs',
-    badge: 'Undergraduate Degree',
-    title: 'B.Sc. Nursing',
-    duration: '4 Years',
-    eligibility: '10+2 (BiPC / Science) with Physics, Chemistry & Biology',
-    description:
-      'Comprehensive undergraduate nursing degree combining medical sciences, clinical nursing care, community health, research, and supervised hospital rotations.',
-    highlights: [
-      'Anatomy, Physiology & Nursing Foundations',
-      'Medical-Surgical, Pediatric & Obstetric Nursing',
-      'Hospital Clinical Postings & Community Health',
-    ],
-    featured: true,
-  },
-  {
     id: 'gnm',
     category: 'Nursing Programs',
     badge: 'Nursing Diploma',
@@ -43,7 +27,7 @@ const COURSES_LIST = [
       'Midwifery & Maternity Care Training',
       'Supervised Clinical & Hospital Rotations',
     ],
-    featured: false,
+    featured: true,
   },
   {
     id: 'dmlt',

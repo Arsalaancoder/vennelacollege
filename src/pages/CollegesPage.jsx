@@ -4,7 +4,6 @@ import {
   Award,
   Building2,
   CheckCircle2,
-  GraduationCap,
   Hospital,
   MapPin,
   Microscope,
@@ -48,24 +47,6 @@ const COLLEGES = [
     ],
     variant: 'white',
     icon: Hospital,
-  },
-  {
-    id: 'vennela-bsc',
-    badge: 'Undergraduate Nursing',
-    title: 'Vennela College of Nursing',
-    location: 'Nalgonda, Telangana',
-    sponsoringBody: 'Vennela Nursing Institution',
-    program: 'B.Sc. Nursing (4 Years)',
-    description:
-      'Dedicated to undergraduate nursing education, combining medical sciences, nursing research, leadership, and supervised multi-specialty hospital rotations.',
-    highlights: [
-      '4-Year B.Sc. Nursing Degree Curriculum',
-      'Smart Classrooms & Digital Medical Library',
-      'Comprehensive ICU, OT & Ward Clinical Exposure',
-      'Career Counseling & Hospital Placement Support',
-    ],
-    variant: 'green',
-    icon: GraduationCap,
   },
 ];
 
@@ -178,7 +159,7 @@ export default function CollegesPage() {
       {/* Colleges Grid */}
       <section className="py-16 lg:py-20 bg-[#C1C8D0]/35">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-7">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-7">
             {COLLEGES.map((college) => {
               const Icon = college.icon;
               const isGreen = college.variant === 'green';

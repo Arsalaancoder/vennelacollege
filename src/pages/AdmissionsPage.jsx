@@ -3,10 +3,6 @@ import { CheckCircle2, ClipboardCheck, GraduationCap, Send, ShieldCheck } from '
 
 const ELIGIBILITY_CRITERIA = [
   {
-    program: 'B.Sc. Nursing (4 Years)',
-    criteria: '10+2 / Intermediate with Physics, Chemistry & Biology (BiPC) and minimum 45% aggregate marks as per nursing council norms.',
-  },
-  {
     program: 'GNM — General Nursing & Midwifery (3 Years)',
     criteria: '10+2 in any stream (Science preferred) with minimum 40% aggregate marks and age between 17 and 35 years.',
   },
@@ -40,7 +36,6 @@ const ADMISSION_STEPS = [
 ];
 
 const PROGRAM_OPTIONS = [
-  'B.Sc. Nursing',
   'General Nursing & Midwifery (GNM)',
   'DMLT — Medical Laboratory Technology',
   'DMIT — Medical Imaging Technology',
@@ -56,7 +51,7 @@ export default function AdmissionsPage() {
     name: '',
     email: '',
     phone: '',
-    course: 'B.Sc. Nursing',
+    course: 'General Nursing & Midwifery (GNM)',
   });
   const [submitted, setSubmitted] = useState(false);
 
@@ -98,7 +93,7 @@ export default function AdmissionsPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {ELIGIBILITY_CRITERIA.map((item, idx) => (
               <div
                 key={item.program}
@@ -182,7 +177,7 @@ export default function AdmissionsPage() {
                     type="button"
                     onClick={() => {
                       setSubmitted(false);
-                      setForm({ name: '', email: '', phone: '', course: 'B.Sc. Nursing' });
+                      setForm({ name: '', email: '', phone: '', course: 'General Nursing & Midwifery (GNM)' });
                     }}
                     className="mt-3 inline-flex items-center justify-center rounded-full bg-[#087E10] text-white text-xs font-semibold px-5 py-2"
                   >
